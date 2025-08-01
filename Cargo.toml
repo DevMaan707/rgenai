@@ -53,11 +53,13 @@ actix-web = { version = "4.0", optional = true }
 
 [features]
 default = []
-postgres = ["tokio-postgres", "pgvector", "deadpool-postgres"]
-pinecone = []
-upstash = []
-storage = ["postgres", "pinecone", "upstash"]
 server = ["actix-web"]
 [[example]]
 name = "text"
 path = "examples/text.rs"
+[[example]]
+name = "image"
+path = "examples/image.rs"
+[[example]]
+name = "embedding"
+path = "examples/embedding.rs"
